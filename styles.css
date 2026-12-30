@@ -123,6 +123,13 @@ body > p {
   width: 80%;
 }
 
+.intro {
+  margin: 0 0 20px;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .flyers {
   box-sizing: border-box;
   width: 100%;
