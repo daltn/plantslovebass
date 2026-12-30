@@ -189,12 +189,7 @@ body > p {
   }
 
   .radio-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .artist {
-    margin-top: 6px;
-    font-size: 12px;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
