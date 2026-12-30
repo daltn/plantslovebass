@@ -123,33 +123,62 @@ body > p {
   width: 80%;
 }
 
-.tickets {
-  display: block;
-  margin: 0 auto;
-  width: fit-content;
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: #0b00f1;
-  text-decoration: none;
-  padding: 16px 40px;
-  border: 2px solid #0b00f1;
-  border-radius: 10px;
-  transition: all 0.25s ease;
+.intro {
+  margin: 0 0 20px;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
 }
 
-.tickets:hover {
-  color: #fff;
-  background-color: #0b00f1;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-}
-
-.sc-player {
-  max-width: 540px;
+.flyers {
+  box-sizing: border-box;
   width: 100%;
-  margin-bottom: 20px;
+  max-width: 1000px;
+  padding: 0 12px;
+  margin: 20px 0;
+}
+
+.flyers h2 {
+  text-align: center;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.flyer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.radio-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.flyer-grid a {
+  display: block;
+  transition: opacity 0.6s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.flyer-grid a:hover,
+.flyer-grid a:focus-visible {
+  opacity: 0.3;
+}
+
+.flyer-grid img {
+  display: block;
+  margin: 0;
+  max-width: none;
+}
+
+@media (max-width: 600px) {
+  .flyer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .radio-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 img {
