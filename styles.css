@@ -146,10 +146,55 @@ body > p {
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
 
-.sc-player {
-  max-width: 540px;
+.flyers {
+  box-sizing: border-box;
   width: 100%;
-  margin-bottom: 20px;
+  max-width: 1000px;
+  padding: 0 12px;
+  margin: 20px 0;
+}
+
+.flyers h2 {
+  text-align: center;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.flyer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.radio-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.flyer-grid a {
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.flyer-grid a:hover,
+.flyer-grid a:focus-visible {
+  transform: translateY(-4px);
+}
+
+.flyer-grid img {
+  display: block;
+  margin: 0;
+  max-width: none;
+}
+
+@media (max-width: 600px) {
+  .flyer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .radio-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 img {
